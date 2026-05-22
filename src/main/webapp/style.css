@@ -1,0 +1,134 @@
+/* --- CONFIGURATION GLOBALE XXL --- */
+:root {
+    --primary: #1a2a6c;
+    --secondary: #b21f1f;
+    --accent: #fdbb2d;
+    --success: #2ecc71;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    color: #2c3e50;
+    min-height: 100vh;
+}
+
+/* --- ACCUEIL (INDEX) --- */
+.main-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    text-align: center;
+}
+
+.logo {
+    font-size: 3rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.logo span { color: var(--secondary); }
+
+.card {
+    background: white;
+    padding: 60px;
+    border-radius: 40px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+    max-width: 800px;
+    width: 90%;
+}
+
+h1 { font-size: 4rem; margin-bottom: 20px; text-transform: uppercase; }
+
+.custom-btn {
+    display: inline-flex;
+    align-items: center;
+    background: var(--primary);
+    color: white;
+    padding: 25px 50px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+    transition: 0.4s;
+    margin-top: 30px;
+}
+
+.custom-btn:hover { transform: scale(1.05); background: var(--secondary); }
+
+/* --- PAGE DE LISTE (SUBLIMÉE) --- */
+.top-interface {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 95%;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+/* Recherche Géante */
+.search-container input {
+    padding: 20px 30px;
+    width: 500px;
+    border-radius: 50px;
+    border: 3px solid #eee;
+    font-size: 1.2rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+.search-container input:focus { border-color: var(--primary); }
+
+/* Bouton Ajouter XXL à côté */
+.btn-add-xxl {
+    background: linear-gradient(45deg, var(--success), #27ae60);
+    color: white;
+    padding: 20px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 900;
+    font-size: 1.3rem;
+    box-shadow: 0 10px 20px rgba(46, 204, 113, 0.3);
+}
+
+/* Tableau Plein Écran */
+table {
+    width: 95%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;
+    font-size: 1.4rem; /* Écriture agrandie */
+}
+
+th {
+    background: var(--primary);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+td {
+    padding: 25px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+/* --- FORMULAIRE D'AJOUT --- */
+.input-container input {
+    width: 100%;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    border: 2px solid #ddd;
+    font-size: 1.3rem;
+    text-align: center;
+}
